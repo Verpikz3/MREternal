@@ -1,0 +1,295 @@
+{
+    "backtrack": {
+        "amount": 40,
+        "delay": 206,
+        "enabled": true
+    },
+    "combat": {
+        "weapon_configs": [
+            {
+                "aim_distance_check": false,
+                "aim_draw_fov": false,
+                "aim_enabled": true,
+                "aim_fov": 11.199999809265137,
+                "aim_humanize": true,
+                "aim_ignore_invisible": true,
+                "aim_max_distance": 300,
+                "aim_prediction": false,
+                "aim_selected_aim_points": [
+                    true,
+                    true,
+                    true,
+                    false
+                ],
+                "aim_speed": 3.700000047683716,
+                "aim_target_switch_delay": 477.6000061035156,
+                "aim_targets": [
+                    true,
+                    false
+                ],
+                "flick_cancel_aiming_away": false,
+                "flick_charge_requirement": 44.70000076293945,
+                "flick_delay_between_shot": 500,
+                "flick_enabled": false,
+                "flick_fov": 15.0,
+                "flick_ignore_invisible": true,
+                "flick_prediction": false,
+                "flick_selected_aim_points": [
+                    true,
+                    false,
+                    false,
+                    false
+                ],
+                "flick_speed": 5.599999904632568,
+                "flick_targets": [
+                    true,
+                    false
+                ],
+                "trigger_bot_delay": 1,
+                "trigger_bot_enabled": true,
+                "trigger_bot_keybind": 0,
+                "trigger_ignore_invisible": true,
+                "trigger_selected_hitbox": [
+                    true,
+                    true,
+                    true,
+                    true
+                ]
+            },
+            {
+                "aim_distance_check": false,
+                "aim_draw_fov": false,
+                "aim_enabled": true,
+                "aim_fov": 11.199999809265137,
+                "aim_humanize": true,
+                "aim_ignore_invisible": true,
+                "aim_max_distance": 300,
+                "aim_prediction": false,
+                "aim_selected_aim_points": [
+                    true,
+                    true,
+                    true,
+                    false
+                ],
+                "aim_speed": 3.700000047683716,
+                "aim_target_switch_delay": 477.6000061035156,
+                "aim_targets": [
+                    true,
+                    false
+                ],
+                "flick_cancel_aiming_away": false,
+                "flick_charge_requirement": 44.70000076293945,
+                "flick_delay_between_shot": 500,
+                "flick_enabled": false,
+                "flick_fov": 15.0,
+                "flick_ignore_invisible": true,
+                "flick_prediction": false,
+                "flick_selected_aim_points": [
+                    true,
+                    false,
+                    false,
+                    false
+                ],
+                "flick_speed": 5.599999904632568,
+                "flick_targets": [
+                    true,
+                    false
+                ],
+                "trigger_bot_delay": 1,
+                "trigger_bot_enabled": true,
+                "trigger_bot_keybind": 0,
+                "trigger_ignore_invisible": true,
+                "trigger_selected_hitbox": [
+                    true,
+                    true,
+                    true,
+                    true
+                ]
+            },
+            {
+                "aim_distance_check": false,
+                "aim_draw_fov": false,
+                "aim_enabled": true,
+                "aim_fov": 11.199999809265137,
+                "aim_humanize": true,
+                "aim_ignore_invisible": true,
+                "aim_max_distance": 300,
+                "aim_prediction": false,
+                "aim_selected_aim_points": [
+                    true,
+                    true,
+                    true,
+                    false
+                ],
+                "aim_speed": 3.700000047683716,
+                "aim_target_switch_delay": 477.6000061035156,
+                "aim_targets": [
+                    true,
+                    false
+                ],
+                "flick_cancel_aiming_away": false,
+                "flick_charge_requirement": 44.70000076293945,
+                "flick_delay_between_shot": 500,
+                "flick_enabled": false,
+                "flick_fov": 15.0,
+                "flick_ignore_invisible": true,
+                "flick_prediction": false,
+                "flick_selected_aim_points": [
+                    true,
+                    false,
+                    false,
+                    false
+                ],
+                "flick_speed": 5.599999904632568,
+                "flick_targets": [
+                    true,
+                    false
+                ],
+                "trigger_bot_delay": 1,
+                "trigger_bot_enabled": true,
+                "trigger_bot_keybind": 0,
+                "trigger_ignore_invisible": true,
+                "trigger_selected_hitbox": [
+                    true,
+                    true,
+                    true,
+                    true
+                ]
+            },
+            {
+                "aim_distance_check": false,
+                "aim_draw_fov": false,
+                "aim_enabled": true,
+                "aim_fov": 11.199999809265137,
+                "aim_humanize": true,
+                "aim_ignore_invisible": true,
+                "aim_max_distance": 300,
+                "aim_prediction": false,
+                "aim_selected_aim_points": [
+                    true,
+                    true,
+                    true,
+                    false
+                ],
+                "aim_speed": 3.700000047683716,
+                "aim_target_switch_delay": 477.6000061035156,
+                "aim_targets": [
+                    true,
+                    false
+                ],
+                "flick_cancel_aiming_away": false,
+                "flick_charge_requirement": 44.70000076293945,
+                "flick_delay_between_shot": 500,
+                "flick_enabled": false,
+                "flick_fov": 15.0,
+                "flick_ignore_invisible": true,
+                "flick_prediction": false,
+                "flick_selected_aim_points": [
+                    true,
+                    false,
+                    false,
+                    false
+                ],
+                "flick_speed": 5.599999904632568,
+                "flick_targets": [
+                    true,
+                    false
+                ],
+                "trigger_bot_delay": 1,
+                "trigger_bot_enabled": true,
+                "trigger_bot_keybind": 0,
+                "trigger_ignore_invisible": true,
+                "trigger_selected_hitbox": [
+                    true,
+                    true,
+                    true,
+                    true
+                ]
+            }
+        ]
+    },
+    "hotkeys": {
+        "aimbot_key": 6,
+        "aimbot_mode": 1,
+        "backtrack_key": 0,
+        "backtrack_mode": 1,
+        "flick_key": 164,
+        "flick_mode": 1,
+        "triggerbot_key": 6,
+        "triggerbot_mode": 1
+    },
+    "menu_key": 45,
+    "misc": {
+        "auto_ability": {
+            "ability_index": 3,
+            "enabled": false,
+            "health_treshold": 30
+        }
+    },
+    "settings": {
+        "m_accent_color": [
+            1.0,
+            0.7215686440467834,
+            0.29411765933036804,
+            1.0
+        ],
+        "stream_mode": true
+    },
+    "visuals": {
+        "enemy_ultimate_display": true,
+        "offscreen_esp": {
+            "enabled": false,
+            "invisible_color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "show_hero_icon": true,
+            "visible_check": true,
+            "visible_color": [
+                0.0,
+                1.0,
+                0.0,
+                1.0
+            ]
+        },
+        "player_esp": {
+            "draw_box": false,
+            "draw_hero_name": true,
+            "draw_name": false,
+            "enabled": true,
+            "ignore_invisible": true,
+            "invisible_color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "invisible_skeleton_color": [
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "show_armor": false,
+            "show_distance": false,
+            "show_hp": true,
+            "show_outlines": false,
+            "show_skeleton": true,
+            "show_weapon": false,
+            "visible_color": [
+                0.0,
+                1.0,
+                0.0,
+                1.0
+            ],
+            "visible_skeleton_color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ]
+        }
+    }
+}

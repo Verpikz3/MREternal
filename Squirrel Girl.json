@@ -1,0 +1,643 @@
+{
+    "backtrack": {
+        "amount": 40,
+        "delay": 159,
+        "enabled": true,
+        "keybind": 0,
+        "keybind_mode": 2
+    },
+    "combat": {
+        "aimbot_1": {
+            "aim_draw_fov": false,
+            "aim_enabled": true,
+            "aim_humanize": true,
+            "aim_keybind": 2,
+            "aim_mode": 1,
+            "aim_prediction": true,
+            "aim_selected_aim_points": [
+                true,
+                false,
+                true,
+                false
+            ],
+            "aim_speed": 5.099999904632568,
+            "aim_target_switch_delay": 194.0,
+            "target_preset_id": "857c25f8"
+        },
+        "aimbot_2": {
+            "aim_draw_fov": false,
+            "aim_enabled": false,
+            "aim_humanize": false,
+            "aim_keybind": 0,
+            "aim_mode": 1,
+            "aim_prediction": false,
+            "aim_selected_aim_points": [
+                false,
+                false,
+                false,
+                false
+            ],
+            "aim_speed": 5.0,
+            "aim_target_switch_delay": 0.0,
+            "target_preset_id": ""
+        },
+        "flickbot": {
+            "11": {
+                "flick_always_fire": false,
+                "flick_cancel_aiming_away": false,
+                "flick_charge_requirement": 100.0,
+                "flick_delay_between_shot": 1,
+                "flick_enabled": true,
+                "flick_keybind": 6,
+                "flick_mode": 1,
+                "flick_prediction": true,
+                "flick_selected_aim_points": [
+                    true,
+                    false,
+                    true,
+                    false
+                ],
+                "flick_speed": 6.800000190734863,
+                "target_preset_id": "713989e3"
+            }
+        },
+        "triggerbot": {
+            "delay": 20,
+            "distance_check": false,
+            "enabled": false,
+            "ignore_invisible": true,
+            "keybind": 0,
+            "keybind_mode": 1,
+            "max_distance": 0,
+            "selected_hitbox": [
+                false,
+                false,
+                false,
+                false
+            ],
+            "target_preset_id": ""
+        }
+    },
+    "hero_features": {
+        "1011": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1014": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1015": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1016": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1017": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1018": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1020": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1021": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1022": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1023": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1024": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1025": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1026": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_dash",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {
+                    "dash_low_hp": false,
+                    "dash_marked": false
+                }
+            }
+        ],
+        "1027": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1028": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1029": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1030": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1031": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1032": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1033": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_kick",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1034": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1035": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1036": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1037": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1038": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1039": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_dash",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1040": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1041": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_dash",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1042": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1043": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1045": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1046": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1047": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1048": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_dash",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1049": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            },
+            {
+                "enabled": false,
+                "key": "auto_kidnap",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1050": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1051": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1052": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1053": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "1054": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ],
+        "9999": [
+            {
+                "enabled": false,
+                "key": "auto_melee",
+                "keybind": 0,
+                "keybind_mode": 2,
+                "options": {}
+            }
+        ]
+    },
+    "menu_key": 45,
+    "misc": {
+        "auto_ability": {
+            "ability_index": 3,
+            "enabled": false,
+            "health_treshold": 30
+        },
+        "ban_phase_overlay": {
+            "enabled": false
+        }
+    },
+    "presets": [
+        {
+            "cfg": {
+                "aim_fov": 10.300000190734863,
+                "angle_weight": 2.0,
+                "distance_check": true,
+                "distance_weight": 0.5,
+                "dps_priority": 0.30000001192092896,
+                "heal_threshold": 0.75,
+                "healer_mode": false,
+                "health_weight": 1.0,
+                "max_distance": 14.0,
+                "role_weight": 0.5,
+                "selected_target_filters": [
+                    true,
+                    false,
+                    true
+                ],
+                "support_priority": 0.5,
+                "use_weight_system": false,
+                "vanguard_priority": 0.800000011920929
+            },
+            "id": "857c25f8",
+            "name": "Squirrel Girl Aimbot 1"
+        },
+        {
+            "cfg": {
+                "aim_fov": 10.699999809265137,
+                "angle_weight": 2.0,
+                "distance_check": false,
+                "distance_weight": 0.5,
+                "dps_priority": 0.30000001192092896,
+                "heal_threshold": 0.75,
+                "healer_mode": false,
+                "health_weight": 1.0,
+                "max_distance": 0.0,
+                "role_weight": 0.5,
+                "selected_target_filters": [
+                    true,
+                    false,
+                    true
+                ],
+                "support_priority": 0.5,
+                "use_weight_system": false,
+                "vanguard_priority": 0.800000011920929
+            },
+            "id": "713989e3",
+            "name": "Squirrel Girl Flick 1"
+        }
+    ],
+    "settings": {
+        "m_accent_color": [
+            1.0,
+            0.7215686440467834,
+            0.29411765933036804,
+            1.0
+        ],
+        "stream_mode": false
+    },
+    "visuals": {
+        "enemy_ultimate_display": true,
+        "offscreen_esp": {
+            "enabled": false,
+            "invisible_color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "show_hero_icon": false,
+            "visible_check": false,
+            "visible_color": [
+                0.0,
+                1.0,
+                0.0,
+                1.0
+            ]
+        },
+        "player_esp": {
+            "draw_box": false,
+            "draw_hero_name": true,
+            "draw_name": false,
+            "enabled": true,
+            "ignore_invisible": false,
+            "invisible_color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "invisible_skeleton_color": [
+                0.8705882430076599,
+                0.1921568661928177,
+                0.38823530077934265,
+                1.0
+            ],
+            "show_armor": false,
+            "show_distance": false,
+            "show_hp": true,
+            "show_outlines": false,
+            "show_skeleton": true,
+            "show_weapon": false,
+            "visible_color": [
+                0.0,
+                1.0,
+                0.0,
+                1.0
+            ],
+            "visible_skeleton_color": [
+                0.47058823704719543,
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "prediction_visual": {
+            "color": [
+                1.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "enabled": false
+        },
+        "world_esp": {
+            "enabled": false,
+            "max_distance": 250,
+            "show_entity_types": [
+                true,
+                true,
+                true
+            ],
+            "show_health_pack": false
+        }
+    }
+}
